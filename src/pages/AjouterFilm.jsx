@@ -63,7 +63,7 @@ function AjouterFilm({ onAjouter }) {
             </select>
           </div>
           <div className="mb-4">
-            <label className="form-label">URL de l'affiche (facultatif)</label>
+            <label className="form-label">URL de l'affiche</label>
             <input type="url" className="form-control" name="image" placeholder="https://..." value={form.image} onChange={enregistrerC} />
           </div>
           <div className="d-flex gap-2">
